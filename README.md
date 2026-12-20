@@ -26,12 +26,12 @@ The roadmap is divided into six levels:
 
 | Level | Main Focus |
 |---|---|
-| Level 1 | Networking Fundamentals |
-| Level 2 | Core Networking Concepts |
-| Level 3 | Network Administration and Practical Skills |
-| Level 4 | Advanced Networking |
-| Level 5 | Network Security and Cybersecurity Fundamentals |
-| Level 6 | Python for Networking and Automation |
+| [Level 1](level_1/level_1_syllabus.md) | Networking Fundamentals |
+| [Level 2](level_2/level_2_syllabus.md) | Core Networking Concepts |
+| [Level 3](level_3/level_3_syllabus.md) | Network Administration and Practical Skills |
+| [Level 4](level_4/level_4_syllabus.md) | Advanced Networking |
+| [Level 5](level_5/level_5_syllabus.md) | Network Security and Cybersecurity Fundamentals |
+| [Level 6](level_6/level_6_syllabus.md) | Python for Networking and Automation |
 
 By completing these levels, you will develop knowledge of networking fundamentals, protocols, network devices, IP addressing, routing, network configuration, troubleshooting, security, and basic network automation.
 
